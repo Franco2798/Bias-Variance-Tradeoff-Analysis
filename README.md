@@ -12,7 +12,7 @@ The analysis is performed using Python within a Jupyter Notebook (hw_4.ipynb) an
 -   `hw_4.ipynb`:  
     - Jupyter Notebook containing Python code to simulate experiments, compute bias, variance, and visualize results.  
 
--   `hw_4.csv`:  
+-   `hw_4.html`:  
     - Rendered HTML file generated from the notebook.  
 
 ## Requirements
